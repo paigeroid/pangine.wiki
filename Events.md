@@ -50,8 +50,38 @@ Events are used to respond to actions like a player joining or a signal being th
 > ```js
 > let event = new inst.Event("example");
 >
-> event.fire("abc", 123);
+> inst.on("example", () => {
+>     // action
+> });
+> ```
+
+<br>
+
+> ## Event.fire()
+> description: fires an event <br>
+> parameters: ... <br>
+> ```js
+> let event = new inst.Event("example");
 >
-> 
+> inst.on("example", (a, b) => {
+>     console.log(a, b) // abc 123
+> });
 >
+> event.fire("abc", 123)
+> ```
+
+<br>
+
+> ## Event.listen()
+> description: listens to an event <br>
+> parameters: 
+> - action `Function`: action that is ran when the event is fired
+> ```js
+> let event = new inst.Event("example");
+>
+> event.listen( (a, b) => {
+>     console.log(a, b) // abc 123
+> });
+>
+> event.fire("abc", 123)
 > ```
