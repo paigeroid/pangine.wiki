@@ -1,0 +1,84 @@
+Values are used for storing info. There are a few different types of values for different classes.
+
+<br>
+
+## Lobby Values
+Values for lobbies that are created when the lobby is created or by using new lobby.Value()
+```js
+let lobby = new inst.Lobby(ctx, {
+    values: {
+        score: 0
+    }
+});
+
+console.log(lobby.score); // 0
+```
+
+<br><br>
+
+> ## new Lobby.Value()
+> description: creates a new lobby value <br>
+> parameters:
+> - name `String`: name of the value
+> - content `Any`: content of the value
+> ```js
+> let lobby = new inst.Lobby(ctx);
+>
+> new lobby.Value("score", 0);
+>
+> console.log(lobby.score); // 0
+> ```
+
+<br>
+
+## Starter Player Values (multi)
+Values for players that are created when the lobby is created or by using new lobby.PlayerValue()<br> 
+Starter player values are automatically applied onto every player when they join the lobby
+```js
+let lobby = new inst.Lobby(ctx, {
+    playerValues: {
+        score: 0
+    }
+});
+
+let player = lobby.host;
+
+console.log(player.score); // 0
+```
+
+<br><br>
+
+> ## new Lobby.PlayerValue()
+> description: creates a new starter player value <br>
+> parameters:
+> - name `String`: name of the value
+> - content `Any`: content of the value
+> ```js
+> let lobby = new inst.Lobby(ctx);
+>
+> new lobby.PlayerValue("score", 0);
+>
+> let player = lobby.host;
+>
+> console.log(player.score); // 0
+> ```
+
+<br>
+
+## Player Values (single)
+Values for individual players that are created using new player.Value()
+
+<br><br>
+
+> ## new Player.Value()
+> description: creates a new singple player value <br>
+> parameters:
+> - name `String`: name of the value
+> - content `Any`: content of the value
+> ```js
+> let player = lobby.host;
+>
+> new player.Value("score", 0);
+>
+> console.log(player.score); // 0
+> ```
