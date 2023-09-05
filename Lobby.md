@@ -23,3 +23,23 @@ Lobbies are
 >     }
 > });
 > ```
+
+<br><br>
+
+> ## Inst.lobbies
+> description: a list of lobbies ([Soup](https://github.com/paigeroid/stews/wiki/Soup))
+> ```js
+> inst.lobbies.has(id);
+>
+> inst.lobbies.get(id);
+> ```
+
+<br><br>
+
+> ## Lobby.players
+> description: a list of players in a lobby ([Soup](https://github.com/paigeroid/stews/wiki/Soup))
+> ```js
+> lobby.players.has(id);
+>
+> lobby.players.get(id);
+> ```
