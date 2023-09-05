@@ -29,7 +29,7 @@ console.log(lobby.score); // 0
 > console.log(lobby.score); // 0
 > ```
 
-<br>
+<br><br>
 
 ## Starter Player Values
 Values for players that are created when the lobby is created or by using new lobby.StarterPlayerValue()<br> 
@@ -63,7 +63,7 @@ console.log(player.score); // 0
 > console.log(player.score); // 0
 > ```
 
-<br>
+<br><br>
 
 ## Player Values
 Values for individual players that are created using new player.Value()
