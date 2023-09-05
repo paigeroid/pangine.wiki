@@ -1,5 +1,5 @@
 <div align="center" text-align="center">
-<h1>Pangine Docs</h1>
+<h1>Pangine Wiki</h1>
 
 Welcome to the Pangine wiki pages, where you can find documentation about pretty much everything it has to offer.<br><br>
 
