@@ -1,4 +1,4 @@
-Players use two kinds of values those being start player values and player values
+Players use two kinds of values those being starter player values and player values
 
 <br>
 
