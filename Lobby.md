@@ -33,3 +33,11 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 >
 > inst.lobbies.get(id);
 > ```
+
+<br><br>
+
+## Parts
+```js
+{
+    parent
+}
