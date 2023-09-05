@@ -39,3 +39,19 @@ Events are used to respond to actions like a player joining or a signal being th
 | throwSignal                 | When a signal is thrown                                                       | Signal, Lobby                   |
 | catchSignal                 | When a signal is caught                                                       | Signal, Lobby                   |
 | createEvent                 | When a new event is created                                                   | Event                           |
+
+<br>
+
+## Methods
+> ## new Inst.Event()
+> description: creates a new event <br>
+> parameters: 
+> - name `String`<br>  
+> ```js
+> let event = new inst.Event("example");
+>
+> event.fire("abc", 123);
+>
+> 
+>
+> ```
