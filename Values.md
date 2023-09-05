@@ -14,7 +14,7 @@ let lobby = new inst.Lobby(ctx, {
 console.log(lobby.score); // 0
 ```
 
-<br><br>
+<br>
 
 > ## new Lobby.Value()
 > description: creates a new lobby value <br>
@@ -46,7 +46,7 @@ let player = lobby.host;
 console.log(player.score); // 0
 ```
 
-<br><br>
+<br>
 
 > ## new Lobby.StarterPlayerValue()
 > description: creates a new starter player value <br>
@@ -68,7 +68,7 @@ console.log(player.score); // 0
 ## Player Values
 Values for individual players that are created using new player.Value()
 
-<br><br>
+<br>
 
 > ## new Player.Value()
 > description: creates a new single player value <br>
