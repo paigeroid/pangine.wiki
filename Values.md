@@ -32,11 +32,11 @@ console.log(lobby.score); // 0
 <br>
 
 ## Starter Player Values (multi)
-Values for players that are created when the lobby is created or by using new lobby.PlayerValue()<br> 
+Values for players that are created when the lobby is created or by using new lobby.StarterPlayerValue()<br> 
 Starter player values are automatically applied onto every player when they join the lobby
 ```js
 let lobby = new inst.Lobby(ctx, {
-    playerValues: {
+    starterPlayerValues: {
         score: 0
     }
 });
@@ -48,7 +48,7 @@ console.log(player.score); // 0
 
 <br><br>
 
-> ## new Lobby.PlayerValue()
+> ## new Lobby.StarterPlayerValue()
 > description: creates a new starter player value <br>
 > parameters:
 > - name `String`: name of the value
@@ -56,7 +56,7 @@ console.log(player.score); // 0
 > ```js
 > let lobby = new inst.Lobby(ctx);
 >
-> new lobby.PlayerValue("score", 0);
+> new lobby.StarterPlayerValue("score", 0);
 >
 > let player = lobby.host;
 >
