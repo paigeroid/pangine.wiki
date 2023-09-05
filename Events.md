@@ -2,6 +2,7 @@ Events are used to respond to actions like a player joining or a signal being th
 
 > ## Inst.on()
 > description: listens to events<br>
+> alternate: Inst.event()<br>
 > parameters: 
 > - event `String`: name of the event
 > - action `Function`: action that is ran when the event is fired
