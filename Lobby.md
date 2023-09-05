@@ -1,4 +1,4 @@
-Lobbies are 
+Lobbies are the backbone of Pangine and are where most data and players are stored.
 
 <br>
 
@@ -32,14 +32,4 @@ Lobbies are
 > inst.lobbies.has(id);
 >
 > inst.lobbies.get(id);
-> ```
-
-<br><br>
-
-> ## Lobby.players
-> description: a list of players in a lobby ([Soup](https://github.com/paigeroid/stews/wiki/Soup))
-> ```js
-> lobby.players.has(id);
->
-> lobby.players.get(id);
 > ```
