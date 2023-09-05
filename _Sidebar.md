@@ -2,6 +2,6 @@
 ### [Home](https://github.com/paigeroid/pangine/wiki)
 
 > ### Introduction
-> [Installation](https://github.com/paigeroid/pangine/wiki/Installation)<br>
+> [Installation & Setup](https://github.com/paigeroid/pangine/wiki/Installation-&-Setup)<br>
 
 <br>
