@@ -6,10 +6,14 @@
 
 <br>
 
-> ### Basics
+> ### Events
 > [Events](https://github.com/paigeroid/pangine/wiki/Events)<br>
+
+<br>
+
+> ### Values
 > [Values](https://github.com/paigeroid/pangine/wiki/Values)<br>
-> [Signals](https://github.com/paigeroid/pangine/wiki/Signals)<br>
+> [Events](https://github.com/paigeroid/pangine/wiki/Value-Events)<br>
 
 <br>
 
@@ -20,14 +24,19 @@
 > [Signals](https://github.com/paigeroid/pangine/wiki/Lobby-Signals)<br>
 > [Locking](https://github.com/paigeroid/pangine/wiki/Lobby-Locking)<br>
 > [Closing](https://github.com/paigeroid/pangine/wiki/Lobby-Closing)<br>
-> [Default Player Values](https://github.com/paigeroid/pangine/wiki/Default-Player-Values)<br>
 > [Events](https://github.com/paigeroid/pangine/wiki/Lobby-Events)<br>
 
 <br>
 
 > ### Players
-> [Player](https://github.com/paigeroid/pangine/wiki/Lobby)<br>
+> [Player](https://github.com/paigeroid/pangine/wiki/Player)<br>
 > [Values](https://github.com/paigeroid/pangine/wiki/Player-Values)<br>
-> [Events](https://github.com/paigeroid/pangine/wiki/Events)<br>
+> [Events](https://github.com/paigeroid/pangine/wiki/Player-Events)<br>
+
+<br>
+
+> ### Signals
+> [Signals](https://github.com/paigeroid/pangine/wiki/Signals)<br>
+> [Events](https://github.com/paigeroid/pangine/wiki/Signal-Events)<br>
 
 <br>
