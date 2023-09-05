@@ -9,11 +9,21 @@ npm i paigeroid/pangine
 <br>
 
 If you're using the wc starter kit it should be set up like this:
-> src
-> > plugins
-> > > pangine
+```json
+{
+	"token": "put your token here",
+	"intents": 33283,
+	"prefix": "?",
 
-> index.js
+	"compile": {},
+
+	"build": [],
+
+	"plugins": {
+		"pangine": "pangine"
+	}
+}
+```
 
 <br>
 
