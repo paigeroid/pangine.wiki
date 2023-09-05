@@ -31,7 +31,7 @@ console.log(lobby.score); // 0
 
 <br>
 
-## Starter Player Values (multi)
+## Starter Player Values
 Values for players that are created when the lobby is created or by using new lobby.StarterPlayerValue()<br> 
 Starter player values are automatically applied onto every player when they join the lobby
 ```js
@@ -65,13 +65,13 @@ console.log(player.score); // 0
 
 <br>
 
-## Player Values (single)
+## Player Values
 Values for individual players that are created using new player.Value()
 
 <br><br>
 
 > ## new Player.Value()
-> description: creates a new singple player value <br>
+> description: creates a new single player value <br>
 > parameters:
 > - name `String`: name of the value
 > - content `Any`: content of the value
