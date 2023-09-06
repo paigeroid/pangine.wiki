@@ -64,8 +64,25 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 
 <br><br>
 
-## Parts
-```js
-{
-    parent
-}
+## Methods
+> ## Lobby.close()
+> description: deletes the lobby
+> ```js
+> inst.close()
+> ```
+
+<br><br>
+
+> ## Lobby.lock()
+> description: locks the lobby making it so new players can't join
+> ```js
+> inst.lock()
+> ```
+
+<br><br>
+
+> ## Lobby.unlock()
+> description: unlocks the lobby making it so new players can join
+> ```js
+> inst.unlock()
+> ```
