@@ -2,6 +2,24 @@ Players are created from users and they have their own values, methods, and prop
 
 <br><br>
 
+> ## Player
+> description: Players in the game<br>
+> properties:
+> ```js
+> {
+>     parent: Lobby, // lobby the player is in
+>
+>     user: User, // user of the player
+>     values: Soup, // where player values are stored
+>     
+>     Value: Class, // class for creating lobby values
+>
+>     leave: Function, // leaves the lobby
+> }
+> ```
+
+<br><br>
+
 > ## new Lobby.Player()
 > description: creates a new player<br>
 > parameters:
@@ -18,4 +36,13 @@ Players are created from users and they have their own values, methods, and prop
 > lobby.players.has(id);
 >
 > lobby.players.get(id);
+> ```
+
+<br><br>
+
+## Methods
+> ## Player.leave()
+> description: makes the player leave the lobby
+> ```js
+> player.leave()
 > ```
