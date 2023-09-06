@@ -4,6 +4,7 @@
 > ### Introduction
 > [Installation](https://github.com/paigeroid/pangine/wiki/Installation)<br>
 > [Setup & Outline](https://github.com/paigeroid/pangine/wiki/Setup-&-Outline)<br>
+> [Functions & Properties](https://github.com/paigeroid/pangine/wiki/Functions-&-Properties)<br>
 
 <br>
 
