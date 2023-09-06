@@ -1,5 +1,21 @@
 Events are used to respond to actions like a player joining or a signal being thrown <br><br>
 
+<br>
+
+> ## Event
+> description: events are one way to share data between places and are fired when an action occurs <br>
+> properties:
+> ```js
+> {
+>     data: Soup, // data where listeners are stored
+>     
+>     fire: Function, // fires the event
+>     listen: Function // listens to the event
+> }
+> ```
+
+<br><br>
+
 > ## Inst.on()
 > description: listens to events<br>
 > alternate: Inst.event()<br>
