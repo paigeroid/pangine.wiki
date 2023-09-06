@@ -29,3 +29,70 @@ new Pangine("inst");
 >     }
 > });
 > ```
+
+<br><br>
+
+## Using an instance
+You can get instances using wc.pangine.Instances
+```js
+const { inst } = wc.pangine.Instances;
+```
+
+<br><br>
+
+> ## Pangine Instance
+> description: stored in wc.pangine.Instances and contains all info for the specific game. <br>
+> properties:
+> ```js
+> {
+>     name: String, // name of the instance
+>     parent: WillClient, // tied willclient instance
+>
+>     StorageID: String, // ID used to store the instance's storage
+>     storage: Soup, // where things like compiled classes and lobbies are stored
+>
+>     lobbies: Soup, // where lobbies are stored
+>     events: Soup, // where the events are stored
+>     signals: Soup, // where the signals are stored
+>     
+>     Lobby: Class, // class for creating lobbies
+>     Event: Class, // class for creating events
+>     StarterLobbyValue: Class, // class for creating starter lobby values
+>     
+>     close: Function, // function to close a lobby
+>     lock: Function, // function to lock a lobby
+>     unlock: Function // function to unlock a lobby
+> }
+> ```
+
+<br><br>
+
+## Methods
+
+> ## Inst.close()
+> description: deletes a lobby <br>
+> parameters:
+> - ID `String`: ID of the lobby to delete
+> ```js
+> inst.close(id);
+> ```
+
+<br><br>
+
+> ## Inst.lock()
+> description: locks a lobby making it so players can't join <br>
+> parameters:
+> - ID `String`: ID of the lobby to lock
+> ```js
+> inst.lock(id);
+> ```
+
+<br><br>
+
+> ## Inst.unlock()
+> description: unlocks a lobby making it so players can join again <br>
+> parameters:
+> - ID `String`: ID of the lobby to unlock
+> ```js
+> inst.unlock(id);
+> ```
