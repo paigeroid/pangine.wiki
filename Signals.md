@@ -1,5 +1,21 @@
 Signals are used for sharing info between two places using a throw and catch system
 
+<br><br>
+
+> ## Signal
+> description: shares information through a try catch system
+> ```js
+> {
+>     name: String, // name of the signal
+>     parent: Lobby, // lobby for the signal
+>     
+>     throw: Function, // throws info
+>     catch: Function, // catches info
+> }
+> ```
+
+<br><br>
+
 <br>
 
 > ## new Lobby.Signal()
