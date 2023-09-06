@@ -11,7 +11,7 @@ new inst.Lobby.Property("scores", function() {
 
 
 new inst.Lobby.Function("leaderboard", function() {
-    return this.players.sortBy(this.scores, (a, b) => {
+    return this.players.sortBy(this.scores.values, (a, b) => {
         return b - a;
     });
 });
