@@ -3,7 +3,7 @@
 
 > ### Introduction
 > [Installation](https://github.com/paigeroid/pangine/wiki/Installation)<br>
-> [Setup](https://github.com/paigeroid/pangine/wiki/Setup)<br>
+> [Setup & Outline](https://github.com/paigeroid/pangine/wiki/Setup-&-Outline)<br>
 
 <br>
 
