@@ -1,7 +1,7 @@
 Pangine uses an instance system where you can make a new instance for different games if you would like to. <br>
 Both instances and the main class itself are stored inside of your WillClient instance.
 
-<br>
+<br><br>
 
 > ## new Pangine()
 > description: creates a new pangine instance
