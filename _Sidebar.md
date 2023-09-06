@@ -21,6 +21,7 @@
 
 > ### Lobbies
 > [Lobby](https://github.com/paigeroid/pangine/wiki/Lobby)<br>
+> [Values](https://github.com/paigeroid/pangine/wiki/Lobby-Values)<br>
 > [Locking](https://github.com/paigeroid/pangine/wiki/Lobby-Locking)<br>
 > [Closing](https://github.com/paigeroid/pangine/wiki/Lobby-Closing)<br>
 > [Events](https://github.com/paigeroid/pangine/wiki/Lobby-Events)<br>
