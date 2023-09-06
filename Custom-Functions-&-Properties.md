@@ -39,7 +39,7 @@ console.log(lobby.leaderboard()); // returns a greatest to least leaderboard of 
 >
 >
 > new inst.Lobby.Function("leaderboard", function() {
->     return this.players.sort(a, b) => {
+>     return this.players.sort( (a, b) => {
 >         return b.score - a.score;
 >     });
 > });
@@ -67,7 +67,7 @@ console.log(lobby.leaderboard()); // returns a greatest to least leaderboard of 
 >
 >
 > new inst.Lobby.Property("leaderboard", function() {
->     return this.players.sort(a, b) => {
+>     return this.players.sort( (a, b) => {
 >         return b.score - a.score;
 >     });
 > });
