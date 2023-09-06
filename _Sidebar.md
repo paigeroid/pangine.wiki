@@ -10,6 +10,7 @@
 
 > ### Events
 > [Events](https://github.com/paigeroid/pangine/wiki/Events)<br>
+> [Event List](https://github.com/paigeroid/pangine/wiki/Event-List)
 
 <br>
 
