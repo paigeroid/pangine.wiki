@@ -29,6 +29,12 @@ If you're using the wc starter kit it should be set up like this:
 
 # Setup
 ```js
+// somewhere in the index.js file (primarily before any events or commands are built)
 const { Pangine } = wc.pangine
 new Pangine("inst");
+```
+
+```js
+var { wc } = require('path to index.js');
+var { inst } = wc.pangine.Instances;
 ```
