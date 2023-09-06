@@ -2,6 +2,34 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 
 <br>
 
+> ## Lobby
+> description: Used to store data like players and signals <br>
+> properties:
+> ```js
+> {
+>     parent: Pangine, // pangine instance tied to the lobby
+>
+>     id: String, // the lobby's id
+>     ctx: Interaction, // the lobby's context
+>     players: Soup, // where players are stored
+>     values: Soup, // where lobby values are stored
+>     starterPlayerValues: Soup, // where starter player values are stored
+>     home: Any, // value that you can use to store things like other messages
+>     locked: Boolean, // if the lobby is locked or not
+>     
+>     Player: Class, // class for adding players
+>     Value: Class, // class for creating lobby values
+>     StarterPlayerValue: Class, // class for creating starter player values
+>     Signal: Class, // class used for creating signals
+>
+>     close: Function, // deletes the lobby
+>     lock: Function, // locks the lobby making it so new players can't join
+>     unlock: Function, // unlocks the lobby making it so new players can join
+> }
+> ```
+
+<br><br>
+
 > ## new Inst.Lobby()
 > description: Creates a new lobby <br>
 > parameters:
