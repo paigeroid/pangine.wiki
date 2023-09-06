@@ -2,12 +2,14 @@
 ### [Home](https://github.com/paigeroid/pangine/wiki)
 
 > ### Introduction
-> [Installation & Setup](https://github.com/paigeroid/pangine/wiki/Installation-&-Setup)<br>
+> [Installation](https://github.com/paigeroid/pangine/wiki/Installation)<br>
+> [Setup](https://github.com/paigeroid/pangine/wiki/Setup)<br>
 
 <br>
 
 > ### Events
 > [Events](https://github.com/paigeroid/pangine/wiki/Events)<br>
+> [Handling](https://github.com/paigeroid/pangine/wiki/Event-Handling)<br>
 
 <br>
 
