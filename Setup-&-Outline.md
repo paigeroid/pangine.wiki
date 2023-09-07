@@ -1,3 +1,20 @@
+If you're using the wc starter kit it should be set up like this:
+```json
+{
+	"token": "put your token here",
+	"intents": intents,
+	"prefix": prefix,
+
+	"compile": {},
+
+	"build": [],
+
+	"plugins": {
+		"pangine": "pangine"
+	}
+}
+```
+
 Pangine uses an instance system where you can make a new instance for different games if you would like to. <br>
 Both instances and the main class itself are stored inside of your WillClient instance.
 
