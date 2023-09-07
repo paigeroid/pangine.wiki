@@ -14,7 +14,6 @@ If you're using the wc starter kit it should be set up like this:
 	}
 }
 ```
-
 Pangine uses an instance system where you can make a new instance for different games if you would like to. <br>
 Both instances and the main class itself are stored inside of your WillClient instance.
 
@@ -22,6 +21,31 @@ Both instances and the main class itself are stored inside of your WillClient in
 const { Pangine } = wc.pangine;
 
 new Pangine("inst");
+```
+If you're using the starter kit you should create your instances before your builders but after the plugins are added
+```js
+// ...
+
+// exports stuff and adds plugins
+module.exports = exp;
+if (config.plugins && Soup.from(config.plugins).length > 0) {
+	Soup.from(config.plugins).forEach( (call, dir) => {
+		wc.addon(call, dir);
+	});
+}
+
+
+// create your instances here after plugins are compiled but before builders are ran
+const { Pangine } = wc.pangine;
+new Pangine("inst");
+
+
+// builders are ran
+config.build.forEach( (dir) => {
+	wc.build(dir);
+});
+
+// ...
 ```
 
 <br><br>
