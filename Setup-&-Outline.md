@@ -2,8 +2,8 @@ If you're using the wc starter kit it should be set up like this:
 ```json
 {
 	"token": "put your token here",
-	"intents": intents,
-	"prefix": prefix,
+	"intents": "intents",
+	"prefix": "prefix",
 
 	"compile": {},
 
