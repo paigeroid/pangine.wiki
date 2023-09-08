@@ -5,7 +5,7 @@ let player = lobby.players.get(user.id);
 player.leave();
 ```
 
-<br><br>
+<br>
 
 > ## Player.leave()
 > description: makes the player leave the lobby
