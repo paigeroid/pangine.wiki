@@ -32,6 +32,7 @@
 > ### Players
 > [Player](https://github.com/paigeroid/pangine/wiki/Player)<br>
 > [Values](https://github.com/paigeroid/pangine/wiki/Player-Values)<br>
+> [Leaving](https://github.com/paigeroid/pangine/wiki/Player-Leaving)<br>
 > [Events](https://github.com/paigeroid/pangine/wiki/Player-Events)<br>
 
 <br>
