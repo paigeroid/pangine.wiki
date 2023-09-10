@@ -140,7 +140,7 @@ const { inst } = wc.pangine.Instances;
 > inst.unlock(id);
 > ```
 
-<br>
+<br><br>
 
 > ## Inst.findHome()
 > description: finds the lobby tied to a home message or message id <br>
