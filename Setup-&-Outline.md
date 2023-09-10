@@ -95,6 +95,7 @@ const { inst } = wc.pangine.Instances;
 >     lobbies: Soup, // where lobbies are stored
 >     events: Soup, // where the events are stored
 >     signals: Soup, // where the signals are stored
+>     homeIds: Soup. // list of home ids from different lobbies
 >     
 >     Lobby: Class, // class for creating lobbies
 >     Event: Class, // class for creating events
@@ -102,7 +103,8 @@ const { inst } = wc.pangine.Instances;
 >     
 >     close: Function, // function to close a lobby
 >     lock: Function, // function to lock a lobby
->     unlock: Function // function to unlock a lobby
+>     unlock: Function, // function to unlock a lobby
+>     findHome: Function // finds the lobby tied to a home message or message id
 > }
 > ```
 
@@ -136,4 +138,16 @@ const { inst } = wc.pangine.Instances;
 > - ID `String`: ID of the lobby to unlock
 > ```js
 > inst.unlock(id);
+> ```
+
+<br>
+
+> ## Inst.findHome()
+> description: finds the lobby tied to a home message or message id <br>
+> parameters:
+> - Message `Any`: ID string or message object to find the home of
+> ```js
+> inst.findHome(ctx);
+>
+> inst.findHome(ctx.id);
 > ```
