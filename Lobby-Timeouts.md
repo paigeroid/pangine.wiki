@@ -5,6 +5,10 @@ Timeouts delete lobbies after a certain amount of time has passed.
 let lobby = new game.Lobby(ctx, {
     timeout: "5s"
 });
+
+// or
+
+lobby.setTimeout("5s");
 ```
 
 <br>
@@ -24,6 +28,19 @@ let lobby = new game.Lobby(ctx, {
     timeout: "5s",
     timeoutClose: false
 });
+```
+
+<br>
+
+You can also set a default timeout with the instance. Default timeouts are timeouts on every lobby.
+```js
+let game = new Pangine("game", {
+    defaultTimeout: "5s"
+});
+
+// or
+
+game.setDefaultTimeout("5s");
 ```
 
 <br><br>
