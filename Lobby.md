@@ -38,7 +38,10 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 >
 > settings:
 > - starterPlayerValues `Object`: object of values that are automatically applied to players who join the lobby<br>
-> - values `Object`: object of values for the lobby
+> - values `Object`: object of values for the lobby<br>
+> - players `Array`: array of users that are put in the lobby on creation<br>
+> - idLength `Number`: how long the lobby's id will be (defaults to 4)<br>
+> - id `String`: lets you set the lobby's id
 > ```js
 > let lobby = new inst.Lobby(ctx);
 >
@@ -48,7 +51,11 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 >     },
 >     values: {
 >         day: 0
->     }
+>     },
+>     players: [
+>         user1,
+>         user2
+>     ]
 > });
 > ```
 
