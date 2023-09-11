@@ -14,9 +14,12 @@ lobby.close();
 
 > ## Lobby.close()
 > description: deletes the lobby <br>
-> parameters: None
+> parameters: 
+> - ?reason `String`: reason for the lobby getting closed
 > ```js
 > lobby.close();
+>
+> lobby.close("reason");
 > ```
 
 <br><br>
@@ -25,6 +28,9 @@ lobby.close();
 > description: deletes a lobby <br>
 > parameters:
 > - ID `String`: ID of the lobby to close
+> - ?reason `String`: reason for the lobby getting closed
 > ```js
 > game.close(id);
+>
+> game.close(id, "reason");
 > ```
