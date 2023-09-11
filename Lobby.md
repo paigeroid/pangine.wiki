@@ -83,9 +83,13 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 
 ## Methods
 > ## Lobby.close()
-> description: deletes the lobby
+> description: deletes the lobby <br>
+> parameters: 
+> - ?reason `String`: reason for the lobby getting closed
 > ```js
 > lobby.close();
+>
+> lobby.close("reason");
 > ```
 
 <br><br>
