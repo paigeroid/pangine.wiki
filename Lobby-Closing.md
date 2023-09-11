@@ -1,11 +1,11 @@
 Closing deletes the lobby <br>
 You can either close lobbies using Inst.close() or using Lobby.close()
 ```js
-var { inst } = wc.pangine.Instances;
-let lobby = new inst.Lobby(ctx);
+var { game } = wc.pangine.Instances;
+let lobby = new game.Lobby(ctx);
 
 
-inst.close(lobby.id);
+game.close(lobby.id);
 
 lobby.close();
 ```
@@ -26,5 +26,5 @@ lobby.close();
 > parameters:
 > - ID `String`: ID of the lobby to close
 > ```js
-> inst.close(id);
+> game.close(id);
 > ```
