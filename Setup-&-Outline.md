@@ -121,9 +121,12 @@ const { game } = wc.pangine.Instances;
 > ## Inst.close()
 > description: deletes a lobby <br>
 > parameters:
-> - ID `String`: ID of the lobby to delete
+> - ID `String`: ID of the lobby to close
+> - ?reason `String`: reason for the lobby getting closed
 > ```js
 > game.close(id);
+>
+> game.close(id, "reason");
 > ```
 
 <br><br>
