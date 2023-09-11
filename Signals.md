@@ -23,7 +23,7 @@ Signals are used for sharing info between two places using a throw and catch sys
 > parameters:
 > - name `String`: name of the signal
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
 > let signal = new lobby.Signal("example");
 > ```
@@ -34,7 +34,7 @@ Signals are used for sharing info between two places using a throw and catch sys
 > description: throws information given<br>
 > parameters: Any<br>
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 > 
 > let signal = new lobby.Signal("example");
 >
@@ -47,11 +47,11 @@ Signals are used for sharing info between two places using a throw and catch sys
 > description: throws information given<br>
 > parameters: Any<br>
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 > 
 > let signal = new lobby.Signal("example");
 >
-> inst.on("throwSignal", (signal) => {
+> game.on("throwSignal", (signal) => {
 >     let [a, b] = signal.catch();
 >
 >     console.log(a, b); // abc 123
