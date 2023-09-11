@@ -5,7 +5,7 @@ Values are used for storing info. There are a few different types of values for 
 ## Lobby Values
 Values for lobbies that are created when the lobby is created or by using new lobby.Value()
 ```js
-let lobby = new inst.Lobby(ctx, {
+let lobby = new game.Lobby(ctx, {
     values: {
         score: 0
     }
@@ -22,7 +22,7 @@ console.log(lobby.score); // 0
 > - name `String`: name of the value
 > - content `Any`: content of the value
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
 > new lobby.Value("score", 0);
 >
@@ -55,13 +55,13 @@ Values for individual players that are created using new player.Value()
 Values for lobbies that are created when the instance is created or by using new inst.StarterLobbyValue()<br>
 Starter lobby values are automatically applied onto every newly created lobby
 ```js
-let inst = new Pangine("inst", {
+let inst = new Pangine("game", {
      starterLobbyValues: {
           score: 0
      }
 });
 
-let lobby = new inst.Lobby(ctx);
+let lobby = new game.Lobby(ctx);
 
 console.log(lobby.score); // 0
 ```
@@ -74,11 +74,11 @@ console.log(lobby.score); // 0
 > - name `String`: name of the value
 > - content `Any`: content of the value
 > ```js
-> let inst = new Pangine("inst");
+> let inst = new Pangine("game");
 >
-> new inst.StarterLobbyValue("score", 0);
+> new game.StarterLobbyValue("score", 0);
 >
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
 > console.log(lobby.score); // 0
 > ```
@@ -89,7 +89,7 @@ console.log(lobby.score); // 0
 Values for players that are created when the lobby is created or by using new lobby.StarterPlayerValue()<br> 
 Starter player values are automatically applied onto every player when they join the lobby
 ```js
-let lobby = new inst.Lobby(ctx, {
+let lobby = new game.Lobby(ctx, {
     starterPlayerValues: {
         score: 0
     }
@@ -108,7 +108,7 @@ console.log(player.score); // 0
 > - name `String`: name of the value
 > - content `Any`: content of the value
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
 > new lobby.StarterPlayerValue("score", 0);
 >
