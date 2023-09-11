@@ -1,11 +1,11 @@
 Locking makes it so players cannot join the lobby anymore<br>
 You can either lock using Inst.lock() or using Lobby.lock()
 ```js
-var { inst } = wc.pangine.Instances;
-let lobby = new inst.Lobby(ctx);
+var { game } = wc.pangine.Instances;
+let lobby = new game.Lobby(ctx);
 
 
-inst.lock(lobby.id);
+game.lock(lobby.id);
 
 lobby.lock();
 ```
@@ -35,7 +35,7 @@ lobby.lock();
 > parameters:
 > - ID `String`: ID of the lobby to lock
 > ```js
-> inst.lock(id);
+> game.lock(id);
 > ```
 
 <br><br>
@@ -45,5 +45,5 @@ lobby.lock();
 > parameters:
 > - ID `String`: ID of the lobby to unlock
 > ```js
-> inst.unlock(id);
+> game.unlock(id);
 > ```
