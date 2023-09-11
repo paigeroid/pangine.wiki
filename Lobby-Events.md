@@ -2,7 +2,7 @@
 |-----------------------------|-----------------------------------------------------------------------------------|---------------------------------|
 | createLobby                 | A new lobby is created                                                            | Lobby                           |
 | updateLobby                 | A lobby is updated                                                                | Property, Lobby                 |
-| closeLobby                  | A lobby is closed                                                                 | Lobby                           |
+| closeLobby                  | A lobby is closed                                                                 | Lobby, Reason                   |
 | lockLobby                   | A lobby is locked                                                                 | Lobby                           |
 | unlockLobby                 | A lobby is unlocked                                                               | Lobby                           |
 | lobbyTimeout                | A lobby is timed out                                                              | Lobby, Timeout                  |
