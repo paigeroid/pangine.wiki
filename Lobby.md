@@ -43,9 +43,9 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 > - idLength `Number`: how long the lobby's id will be (defaults to 4)<br>
 > - id `String`: lets you set the lobby's id
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
-> let lobby = new inst.Lobby(ctx, {
+> let lobby = new game.Lobby(ctx, {
 >     starterPlayerValues: {
 >         score: 0
 >     },
@@ -64,9 +64,9 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 > ## Inst.lobbies
 > description: a list of lobbies ([Soup](https://github.com/paigeroid/stews/wiki/Soup))
 > ```js
-> inst.lobbies.has(id);
+> game.lobbies.has(id);
 >
-> inst.lobbies.get(id);
+> game.lobbies.get(id);
 > ```
 
 <br><br>
