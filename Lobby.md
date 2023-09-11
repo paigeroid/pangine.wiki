@@ -16,6 +16,9 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 >     starterPlayerValues: Soup, // where starter player values are stored
 >     home: Any, // value that you can use to store things like other messages
 >     locked: Boolean, // if the lobby is locked or not
+>     timeout: Timeout, // info for timeouts
+>     timeoutTime: Number, // how long the current timeout is
+>     timeoutClose: Boolean, // if the lobby should close when it times out
 >     
 >     Player: Class, // class for adding players
 >     Value: Class, // class for creating lobby values
@@ -41,6 +44,8 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 > - values `Object`: object of values for the lobby<br>
 > - players `Array`: array of users that are put in the lobby on creation<br>
 > - idLength `Number`: how long the lobby's id will be (defaults to 4)<br>
+> - timeout `Any`: number (seconds) or string (time) that decides how long the timeout lasts
+> - timeoutClose `Boolean`: if the lobby should close when it times out (defaults to true)
 > - id `String`: lets you set the lobby's id
 > ```js
 > let lobby = new game.Lobby(ctx);
@@ -49,13 +54,18 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 >     starterPlayerValues: {
 >         score: 0
 >     },
+>
 >     values: {
 >         day: 0
 >     },
+>
 >     players: [
 >         user1,
 >         user2
->     ]
+>     ],
+>
+>     timeout: "3s",
+>     timeoutClose: true
 > });
 > ```
 
@@ -75,7 +85,7 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 > ## Lobby.close()
 > description: deletes the lobby
 > ```js
-> lobby.close()
+> lobby.close();
 > ```
 
 <br><br>
@@ -83,7 +93,7 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 > ## Lobby.lock()
 > description: locks the lobby making it so new players can't join
 > ```js
-> lobby.lock()
+> lobby.lock();
 > ```
 
 <br><br>
@@ -91,5 +101,39 @@ Lobbies are the backbone of Pangine and are where most data and players are stor
 > ## Lobby.unlock()
 > description: unlocks the lobby making it so new players can join
 > ```js
-> lobby.unlock()
+> lobby.unlock();
+> ```
+
+<br><br>
+
+> ## Lobby.setTimeout()
+> description: unlocks the lobby making it so new players can join<br>
+> parameters:
+> - ?time `Any`: how long the timeout should be
+> ```js
+> lobby.setTimeout("5s");
+>
+> lobby.setTimeout(5);
+> ```
+
+<br><br>
+
+> ## Lobby.resetTimeout()
+> description: resets the timeout<br>
+> parameters:
+> - ?time `Any`: how long the timeout should be
+> ```js
+> lobby.resetTimeout();
+>
+> lobby.resetTimeout("5s");
+>
+> lobby.resetTimeout(5);
+> ```
+
+<br><br>
+
+> ## Lobby.clearTimeout()
+> description: removes the current timeout
+> ```js
+> lobby.clearTimeout();
 > ```
