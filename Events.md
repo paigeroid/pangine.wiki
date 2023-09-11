@@ -24,9 +24,9 @@ Events are used to respond to actions like a player joining or a signal being th
 > - action `Function`: action that is ran when the event is fired
 > ```js
 > var { wc } = require('path to index.js');
-> var { inst } = wc.pangine.Instances;
+> var { game } = wc.pangine.Instances;
 >
-> inst.on("playerJoin", (player, lobby) => {
+> game.on("playerJoin", (player, lobby) => {
 >     console.log(`${player.user.username} joined lobby ${lobby.id}`);
 > });
 > ```
@@ -39,9 +39,9 @@ Events are used to respond to actions like a player joining or a signal being th
 > parameters: 
 > - name `String`<br>  
 > ```js
-> let event = new inst.Event("example");
+> let event = new game.Event("example");
 >
-> inst.on("example", () => {
+> game.on("example", () => {
 >     // action
 > });
 > ```
@@ -52,9 +52,9 @@ Events are used to respond to actions like a player joining or a signal being th
 > description: fires an event <br>
 > parameters: ... <br>
 > ```js
-> let event = new inst.Event("example");
+> let event = new game.Event("example");
 >
-> inst.on("example", (a, b) => {
+> game.on("example", (a, b) => {
 >     console.log(a, b) // abc 123
 > });
 >
@@ -68,7 +68,7 @@ Events are used to respond to actions like a player joining or a signal being th
 > parameters: 
 > - action `Function`: action that is ran when the event is fired
 > ```js
-> let event = new inst.Event("example");
+> let event = new game.Event("example");
 >
 > event.listen( (a, b) => {
 >     console.log(a, b) // abc 123
