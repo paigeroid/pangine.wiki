@@ -5,7 +5,7 @@ Lobbies have two main value things those being lobby values and starter player v
 ## Lobby Values
 Values for lobbies that are created when the lobby is created or by using new lobby.Value()
 ```js
-let lobby = new inst.Lobby(ctx, {
+let lobby = new game.Lobby(ctx, {
     values: {
         score: 0
     }
@@ -22,7 +22,7 @@ console.log(lobby.score); // 0
 > - name `String`: name of the value
 > - content `Any`: content of the value
 > ```js
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
 > new lobby.Value("score", 0);
 >
@@ -35,13 +35,13 @@ console.log(lobby.score); // 0
 Values for lobbies that are created when the instance is created or by using new inst.StarterLobbyValue()<br>
 Starter lobby values are automatically applied onto every newly created lobby
 ```js
-let inst = new Pangine("inst", {
+let game = new Pangine("game", {
      starterLobbyValues: {
           score: 0
      }
 });
 
-let lobby = new inst.Lobby(ctx);
+let lobby = new game.Lobby(ctx);
 
 console.log(lobby.score); // 0
 ```
@@ -54,11 +54,11 @@ console.log(lobby.score); // 0
 > - name `String`: name of the value
 > - content `Any`: content of the value
 > ```js
-> let inst = new Pangine("inst");
+> let game = new Pangine("game");
 >
-> new inst.StarterLobbyValue("score", 0);
+> new game.StarterLobbyValue("score", 0);
 >
-> let lobby = new inst.Lobby(ctx);
+> let lobby = new game.Lobby(ctx);
 >
 > console.log(lobby.score); // 0
 > ```
