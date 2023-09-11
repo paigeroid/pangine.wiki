@@ -1,4 +1,4 @@
-Homes are for storing things like messages in lobbies so you can do things like edit them.
+Homes are for storing things like messages in lobbies so you can do things like edit them more easily.
 ```js
 let lobby = new inst.Lobby(ctx);
 
