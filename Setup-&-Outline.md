@@ -20,7 +20,7 @@ Both instances and the main class itself are stored inside of your WillClient in
 ```js
 const { Pangine } = wc.pangine;
 
-new Pangine("inst");
+new Pangine("game");
 ```
 If you're using the starter kit you should create your instances before your builders but after the plugins are added
 ```js
@@ -37,7 +37,7 @@ if (config.plugins && Soup.from(config.plugins).length > 0) {
 
 // create your instances here after plugins are compiled but before builders are ran
 const { Pangine } = wc.pangine;
-new Pangine("inst");
+new Pangine("game");
 
 
 // builders are ran
@@ -64,7 +64,7 @@ config.build.forEach( (dir) => {
 > new Pangine("frogger"); // creates a new instance named frogger
 > ```
 > ```js
-> new Pangine("inst", {
+> new Pangine("game", {
 >     starterLobbyValues: {
 >         day: 0
 >     }
@@ -76,7 +76,7 @@ config.build.forEach( (dir) => {
 ## Using an instance
 You can get instances using wc.pangine.Instances
 ```js
-const { inst } = wc.pangine.Instances;
+const { game } = wc.pangine.Instances;
 ```
 
 <br><br>
@@ -117,7 +117,7 @@ const { inst } = wc.pangine.Instances;
 > parameters:
 > - ID `String`: ID of the lobby to delete
 > ```js
-> inst.close(id);
+> game.close(id);
 > ```
 
 <br><br>
@@ -127,7 +127,7 @@ const { inst } = wc.pangine.Instances;
 > parameters:
 > - ID `String`: ID of the lobby to lock
 > ```js
-> inst.lock(id);
+> game.lock(id);
 > ```
 
 <br><br>
@@ -137,7 +137,7 @@ const { inst } = wc.pangine.Instances;
 > parameters:
 > - ID `String`: ID of the lobby to unlock
 > ```js
-> inst.unlock(id);
+> game.unlock(id);
 > ```
 
 <br><br>
@@ -147,7 +147,7 @@ const { inst } = wc.pangine.Instances;
 > parameters:
 > - Message `Any`: ID string or message object to find the home of
 > ```js
-> inst.findHome(ctx);
+> game.findHome(ctx);
 >
-> inst.findHome(ctx.id);
+> game.findHome(ctx.id);
 > ```
