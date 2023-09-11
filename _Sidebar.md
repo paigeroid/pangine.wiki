@@ -26,7 +26,7 @@
 > [Values](https://github.com/paigeroid/pangine/wiki/Lobby-Values)<br>
 > [Locking](https://github.com/paigeroid/pangine/wiki/Lobby-Locking)<br>
 > [Closing](https://github.com/paigeroid/pangine/wiki/Lobby-Closing)<br>
-> [Timeout](https://github.com/paigeroid/pangine/wiki/Lobby-Timeout)<br>
+> [Timeouts](https://github.com/paigeroid/pangine/wiki/Lobby-Timeouts)<br>
 > [Events](https://github.com/paigeroid/pangine/wiki/Lobby-Events)<br>
 
 <br>
