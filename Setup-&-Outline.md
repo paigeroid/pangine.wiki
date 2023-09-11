@@ -58,6 +58,7 @@ config.build.forEach( (dir) => {
 >
 > settings:
 > - starterLobbyValues `Object`: object of values that are automatically applied to new lobbies<br>
+> - defaultTimeout `Any`: how long the default timeout should be<br>
 > ```js
 > new Pangine("snake"); // creates a new instance named snake
 >
@@ -67,7 +68,9 @@ config.build.forEach( (dir) => {
 > new Pangine("game", {
 >     starterLobbyValues: {
 >         day: 0
->     }
+>     },
+>
+>    defaultTimeout: "5s"
 > });
 > ```
 
@@ -90,6 +93,7 @@ const { game } = wc.pangine.Instances;
 >     parent: WillClient, // tied willclient instance
 >
 >     StorageID: String, // ID used to store the instance's storage
+>     defaultTimeout: Any, // the instance's default timeout
 >     storage: Soup, // where things like compiled classes and lobbies are stored
 >
 >     lobbies: Soup, // where lobbies are stored
@@ -104,7 +108,9 @@ const { game } = wc.pangine.Instances;
 >     close: Function, // function to close a lobby
 >     lock: Function, // function to lock a lobby
 >     unlock: Function, // function to unlock a lobby
->     findHome: Function // finds the lobby tied to a home message/message id
+>     findHome: Function, // finds the lobby tied to a home message/message id
+>     setDefaultTimeout: Function, // sets the default timeout
+>     clearDefaultTimeout: Function // clears the default timeout
 > }
 > ```
 
@@ -150,4 +156,24 @@ const { game } = wc.pangine.Instances;
 > game.findHome(ctx);
 >
 > game.findHome(ctx.id);
+> ```
+
+<br><br>
+
+> ## Inst.setDefaultTimeout()
+> description: sets the instance's default timeout <br>
+> parameters:
+> - ?time `Any`: how long the timeout should be
+> ```js
+> game.setDefaultTimeout("5s");
+>
+> game.setDefaultTimeout(5);
+> ```
+
+<br><br>
+
+> ## Inst.clearDefaultTimeout()
+> description: clears the instance's default timeout
+> ```js
+> game.clearDefaultTimeout();
 > ```
