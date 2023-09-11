@@ -104,7 +104,7 @@ const { inst } = wc.pangine.Instances;
 >     close: Function, // function to close a lobby
 >     lock: Function, // function to lock a lobby
 >     unlock: Function, // function to unlock a lobby
->     findHome: Function // finds the lobby tied to a home message or message id
+>     findHome: Function // finds the lobby tied to a home message/message id
 > }
 > ```
 
