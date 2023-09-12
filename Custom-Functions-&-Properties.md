@@ -1,4 +1,4 @@
-Almost all of the Pangine classes have extra classes alongside them that can add functions and properties to them.
+Almost all of the Pangine classes have extra classes alongside them that can add functions, properties, and new classes to them.
 ```js
 var { game } = wc.pangine.Instances;
 
@@ -78,4 +78,34 @@ console.log(lobby.leaderboard()); // returns a greatest to least leaderboard of 
 >
 > console.log(lobby.example); // "a"
 > console.log(lobby.leaderboard); // returns a greatest to least leaderboard of all the players
+> ```
+
+<br><br>
+
+> ## new PangineClass.Class()
+> description: creates a new already set up pangine class <br>
+> parameters:
+> - name `String`: name of the function
+> - value `Any`: value of the class (usually a class but if not it'll still work like a class)
+> ```js
+> var { game } = wc.pangine.Instances;
+>
+>
+> new game.Lobby.Class("Leaderboard", class {
+>     constructor(func) {
+>         let lobby = this.parent;
+>
+>         if (!func) func = function(a, b) {
+>             return b.score - a.score;
+>         }
+>
+>         return lobby.players.sort(func);
+>     }
+> });
+>
+>
+> let lobby = new game.Lobby(ctx);
+>
+>
+> console.log(new lobby.Leaderboard()); // returns a greatest to least leaderboard of all the players
 > ```
