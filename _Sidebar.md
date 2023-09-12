@@ -4,7 +4,7 @@
 > ### Introduction
 > [Installation](https://github.com/paigeroid/pangine/wiki/Installation)<br>
 > [Setup & Outline](https://github.com/paigeroid/pangine/wiki/Setup-&-Outline)<br>
-> [Custom Functions & Properties](https://github.com/paigeroid/pangine/wiki/Custom-Functions-&-Properties)<br>
+> [Custom Functions, Properties, & Classes](https://github.com/paigeroid/pangine/wiki/Custom-Functions,-Properties,-&-Classes)<br>
 > [Homes](https://github.com/paigeroid/pangine/wiki/Homes)
 
 <br>
