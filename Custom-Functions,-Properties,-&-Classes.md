@@ -17,7 +17,11 @@ new game.Lobby.Function("leaderboard", function() {
 });
 
 
-let lobby = new game.Lobby(ctx);
+let lobby = new game.Lobby(ctx, {
+    starterPlayerValues: {
+        score: 0
+    }
+});
 
 
 console.log(lobby.scores); // list of all the player's scores
@@ -45,7 +49,11 @@ console.log(lobby.leaderboard()); // returns a greatest to least leaderboard of 
 > });
 >
 >
-> let lobby = new game.Lobby(ctx);
+> let lobby = new game.Lobby(ctx, {
+>     starterPlayerValues: {
+>         score: 0
+>     }
+> });
 >
 >
 > console.log(lobby.example()); // "a"
@@ -73,7 +81,11 @@ console.log(lobby.leaderboard()); // returns a greatest to least leaderboard of 
 > });
 >
 >
-> let lobby = new game.Lobby(ctx);
+> let lobby = new game.Lobby(ctx, {
+>     starterPlayerValues: {
+>         score: 0
+>     }
+> });
 >
 >
 > console.log(lobby.example); // "a"
@@ -104,7 +116,11 @@ console.log(lobby.leaderboard()); // returns a greatest to least leaderboard of 
 > });
 >
 >
-> let lobby = new game.Lobby(ctx);
+> let lobby = new game.Lobby(ctx, {
+>     starterPlayerValues: {
+>         score: 0
+>     }
+> });
 >
 >
 > console.log(new lobby.Leaderboard()); // returns a greatest to least leaderboard of all the players
