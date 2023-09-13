@@ -22,9 +22,27 @@ const { Pangine } = wc.pangine;
 
 new Pangine("game");
 ```
+If you're not using the starter kit then you should export your WC then create your instances
+```js
+// ...
+
+
+// adds the plugin and exports stuff
+wc.addon("pangine", "pangine");
+module.exports = { wc };
+
+
+// create your instances here after you add the plugin and export the stuff
+const { Pangine } = wc.pangine;
+new Pangine("game");
+
+
+// ...
+```
 If you're using the starter kit you should create your instances before your builders but after the plugins are added
 ```js
 // ...
+
 
 // exports stuff and adds plugins
 module.exports = exp;
@@ -44,6 +62,7 @@ new Pangine("game");
 config.build.forEach( (dir) => {
 	wc.build(dir);
 });
+
 
 // ...
 ```
